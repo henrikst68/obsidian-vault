@@ -4,6 +4,7 @@ Shot parameters, bean notes, grinder settings, and dialing-in logs.
 
 ## Machine
 - **Sage SES995**, installed 2026-11-14. Not dialed in yet.
+- **Sage Dual Precision Scale**, added 2026-12-12. Paired with the SES995: the machine stops the shot at the set target weight (weight-based brewing). Replaces stopping the shot by hand on the scale in manual mode.
 - Previous machine: Sage Oracle Touch (SES990), replaced 2026-11-14.
 - Reference: [[Areas/Espresso/SES995 Machine Reference|SES995 Machine Reference]] (manual + reviews: volumetric stop, Auto Dial-In, purge, tamp height limits)
 - Tamper height adjustment screw: factory default **22.86 mm** (noted 2026-11-17, before any adjustment).
