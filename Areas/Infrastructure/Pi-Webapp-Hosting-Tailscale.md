@@ -13,6 +13,8 @@ updated: '2026-07-13'
 
 # Pi Webapp Hosting — Tailscale Funnel + Caddy
 
+> **Update 2027-01-01:** AITrainingCoach is no longer on the Pi (no container, no folder in `/opt/apps`). The references to it below are out of date. Craniolog, Supabase, Caddy and the Funnel are still running. See [[Areas/Infrastructure/README|Infrastructure]].
+
 **Status:** Active, in production use. **Documented retroactively 2026-07-13** during an infrastructure audit — this stack was built by Claude before the Obsidian vault was adopted for project documentation, so it was never written up. It predates [[Home-Network-Agent-Project]] (Caddy container created 2026-03-18; the agent project started 2026-05-31) and is a separate concern from it.
 
 ## Purpose

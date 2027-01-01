@@ -14,12 +14,15 @@ updated: '2026-05-31'
 ---
 # Home Network Agent Project
 
+> **Project history. For the current state, read [[Areas/Infrastructure/README|Infrastructure]].**
+> The topology, blockers and next actions below describe 2026-05-31 and are out of date. The networks have been connected through WireGuard since 2026-07-07. (Notice added 2027-01-01)
+
 **Status:** Active — created 2026-05-31
 **Purpose:** Develop integrations and deploy agents across the home network (Home Assistant, Pi, Hetzner VPS) for expanded capability and hands-on learning.
 
 > Companion to [[TODO-document-wireguard-vpn]]. This note supersedes the connectivity-planning portion of that TODO; the Pi-side WireGuard documentation tasks remain open there until captured directly from the Pi.
 
-## Current topology (verified 2026-05-31)
+## Topology on 2026-05-31 (out of date)
 
 Three network islands that cannot currently reach each other:
 
