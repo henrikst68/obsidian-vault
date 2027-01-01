@@ -14,6 +14,7 @@ Start here. Agents: read [[AGENTS]] before you write anything.
 |---|---|---|
 | [[Areas/Infrastructure/README\|Infrastructure]] | Hetzner VPS, Raspberry Pi, WireGuard, MCP connectors, security | Current state and open items are in the README |
 | [[Areas/HomeAutomation/README\|Home Automation]] | Home Assistant logic and dashboards | [[Automower-Rain-Control]], [[Steffen-Dashboard-Rebuild]] |
+| [[Areas/Collaboration/README\|Collaboration]] | Teams, Teams Rooms and Copilot: lifecycle dates, policy, licensing | [[Retirements and Deadlines]], [[Teams Rooms Devices]] |
 | [[Areas/Coffee Roasting/README\|Coffee Roasting]] | Roasting on the BBQ rotisserie, one note per roast | [[Roasting Guide]], [[Roast Log]] |
 | [[Areas/Espresso/README\|Espresso]] | Sage SES995 recipes and dial-in logs | [[SES995 Machine Reference]] |
 | [[Areas/3DPrinting/README\|3D Printing]] | Prusa Core One projects | [[Mount-ZwiftRide-Laptop]] |
@@ -30,10 +31,10 @@ Start here. Agents: read [[AGENTS]] before you write anything.
 | Folder | Content |
 |---|---|
 | `Inbox/` | Unsorted input. Also holds the shopping list: [[Indkøbsliste]] |
-| `Briefings/` | 94 Collaboration Morning Briefs, 2026-05-07 to 2026-11-11. Daily news, not current facts |
 | `Resources/` | [[Hetzner-Infrastructure]], [[Gopler-aeldes-baglaens-resume]] |
-| `Archive/` | Finished material, including the Sage Oracle Touch SES990 logs |
+| `Archive/` | Finished material: Sage Oracle Touch SES990 logs, and 94 Collaboration Morning Briefs in `Archive/Briefings/` (daily news, not current facts) |
 
 ## Log
 
+- 2027-01-01: Briefs distilled into [[Areas/Collaboration/README|Collaboration]] and moved to `Archive/Briefings/`.
 - 2027-01-01: Index created. It replaces an empty README.

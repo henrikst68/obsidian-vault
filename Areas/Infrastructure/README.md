@@ -76,6 +76,7 @@ Home Assistant 2026.12.2, Pi-hole v6, matter-server 7.0.0b0, Mosquitto, Caddy, C
 
 **Reliability**
 - [ ] Pi host DNS still points to Tailscale MagicDNS (verified: `100.100.100.100`). Same dependency as in [[Incident-2026-09-14-HA-DNS-Tailscale]]. Proposed fix: `tailscale set --accept-dns=false`
+- [ ] Vault MCP drops under load. Observed three times on 2027-01-01: after many calls in a short time it answered `Bad Gateway`, then recovered without manual action. No data was lost. Hypothesis, not checked: `supergateway` starts one process per request and the server runs out of memory. Check `journalctl -u obsidian-mcp` and `journalctl -k` for out-of-memory messages (needs Hetzner shell). Until then: small batches, and list the folder after an error before repeating a write
 - [ ] No DDNS: a new WAN address breaks all WireGuard peers
 - [ ] WireGuard does not start automatically on Yoga (from notes)
 - [ ] Tado: the cloud integration does not support this home. Decided in Dec 2026 to re-pair the devices through Matter. Progress not checked. See [[Incident-2026-10-09-Tado-Matter]]
