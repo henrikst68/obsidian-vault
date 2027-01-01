@@ -72,6 +72,11 @@ Update `updated` whenever the content changes. Use existing tags where they fit.
 2. New notes linked.
 3. Open items listed in the area README, not only inside a dated note.
 
+## 8. Monthly check
+
+A scheduled Claude task, "Monthly Obsidian vault check", runs on the 1st of each month at 10:12. It reports contradictions, outdated facts, missing links, overdue open items and possible secrets. It is instructed to read only. Fixes are applied only after Henrik approves them.
+
 ## Log
 
+- 2027-01-01: Monthly check added. First run: 2027-02-01.
 - 2027-01-01: Created.
